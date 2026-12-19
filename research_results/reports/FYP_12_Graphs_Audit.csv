@@ -1,0 +1,13 @@
+Graph_Number,Graph_Name,Status,File,Description
+1,R2_Model_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_01_R2_Model_Comparison.png,Grouped comparison of RF and XGBoost R2.
+2,MAE_Model_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_02_MAE_Model_Comparison.png,Grouped comparison of RF and XGBoost MAE.
+3,RMSE_Model_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_03_RMSE_Model_Comparison.png,Grouped comparison of RF and XGBoost RMSE.
+4,R2_Absolute_Difference,GENERATED,/content/FYP_12_Graphs/Graph_04_R2_Absolute_Difference.png,Signed difference between RF and XGBoost R2.
+5,MAE_Absolute_Difference,GENERATED,/content/FYP_12_Graphs/Graph_05_MAE_Absolute_Difference.png,Signed difference between RF and XGBoost MAE.
+6,RMSE_Absolute_Difference,GENERATED,/content/FYP_12_Graphs/Graph_06_RMSE_Absolute_Difference.png,Signed difference between RF and XGBoost RMSE.
+7,R2_Scatter_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_07_R2_Scatter_Comparison.png,Scatter comparison of model R2 scores.
+8,MAE_Scatter_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_08_MAE_Scatter_Comparison.png,Scatter comparison of model MAE scores.
+9,RMSE_Scatter_Comparison,GENERATED,/content/FYP_12_Graphs/Graph_09_RMSE_Scatter_Comparison.png,Scatter comparison of model RMSE scores.
+10,RF_Metric_Heatmap,GENERATED,/content/FYP_12_Graphs/Graph_10_RF_Metric_Heatmap.png,Min-max normalized RF metrics; metrics are normalized separately.
+11,XGBoost_Metric_Heatmap,GENERATED,/content/FYP_12_Graphs/Graph_11_XGBoost_Metric_Heatmap.png,Min-max normalized XGBoost metrics; metrics are normalized separately.
+12,Overall_Model_Win_Count,GENERATED,/content/FYP_12_Graphs/Graph_12_Overall_Model_Win_Count.png,"Counts wins across 5 targets and 3 metrics; R² higher is better, errors lower is better."
